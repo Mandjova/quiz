@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mapeamento Comportamental &mdash; Diagnóstico de Perfil</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Space+Mono:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grid-overlay"></div>
+<div class="scan-line"></div>
+
+<main id="app">
+
+  <!-- ===================== TELA INICIAL ===================== -->
+  <section id="screen-intro" class="screen active">
+    <div class="panel">
+      <span class="eyebrow">SISTEMA DE ANÁLISE COMPORTAMENTAL v2.1</span>
+      <div class="core-ring">
+        <div class="core-ring__inner"></div>
+        <div class="core-ring__dot"></div>
+      </div>
+      <h1>Diagnóstico de<br><span class="glow-text">Perfil Comportamental</span></h1>
+      <p class="lead">
+        Um teste profissional de 21 estímulos situacionais, desenvolvido para mapear
+        como você toma decisões, resolve problemas e se relaciona com desafios.
+      </p>
+      <ul class="meta-list">
+        <li><span>21</span> estímulos</li>
+        <li><span>~4</span> minutos</li>
+        <li><span>100%</span> anônimo</li>
+      </ul>
+      <button id="btn-start" class="btn-primary">Iniciar Diagnóstico</button>
+    </div>
+  </section>
+
+  <!-- ===================== TELA DO QUIZ ===================== -->
+  <section id="screen-quiz" class="screen">
+    <div class="quiz-header">
+      <div class="progress-track">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+      <span id="progress-label" class="progress-label">01 / 21</span>
+    </div>
+
+    <div class="panel question-panel">
+      <span class="eyebrow" id="question-tag">ESTÍMULO 01</span>
+      <h2 id="question-text">Carregando...</h2>
+      <div id="options-container" class="options-container"></div>
+    </div>
+  </section>
+
+  <!-- ===================== TELA DE PROCESSAMENTO ===================== -->
+  <section id="screen-processing" class="screen">
+    <div class="panel processing-panel">
+      <div class="core-ring core-ring--small spin">
+        <div class="core-ring__inner"></div>
+      </div>
+      <p class="processing-text" id="processing-text">Processando respostas&hellip;</p>
+    </div>
+  </section>
+
+  <!-- ===================== TELA DE RESULTADO ===================== -->
+  <section id="screen-result" class="screen">
+    <div class="panel result-panel">
+      <span class="eyebrow">RESULTADO DA ANÁLISE</span>
+      <p class="result-kicker">Seu resultado foi analisado.</p>
+      <h1 class="result-title">Você possui um Perfil:</h1>
+      <h2 id="result-name" class="glow-text result-name">—</h2>
+      <p id="result-desc" class="result-desc">—</p>
+      <button id="btn-restart" class="btn-secondary">Refazer diagnóstico</button>
+    </div>
+  </section>
+
+</main>
+
+<!-- Firebase v9 (modular SDK) é importado diretamente dentro de script.js -->
+<script type="module" src="script.js"></script>
+</body>
+</html>
